@@ -1,7 +1,4 @@
-# مصادر بطاقات التجميعات
 
-الصور التالية مأخوذة من منشورات عامة على صفحة Green Store في Facebook، وتُستخدم داخل الموقع كصور مرجعية للبطاقات. الأسعار والمواصفات قابلة للتغير حسب توفر القطع وتاريخ المنشور.
-
-- [BUILD 01 — Ryzen 7 / RTX / 35,000 ليرة](https://www.facebook.com/Greenstore.tech/videos/1933427420696292/)
-- [BUILD 02 — Setup كامل / RTX 4060 / 45,000 ليرة](https://www.facebook.com/Greenstore.tech/videos/1634376897669999/)
-- [BUILD 03 — Core i5 / RTX 4060 / 30,000 ليرة](https://www.facebook.com/Greenstore.tech/videos/1035893618874124/)
+- [BUILD 04 — Ryzen 5 7500F / RTX 5060 / DDR5 / 40,000 ليرة](https://www.facebook.com/Greenstore.tech/videos/1001116422334373/)
+- [BUILD 05 — White Edition / Ryzen 7 7800X3D](https://www.facebook.com/Greenstore.tech/videos/1409448154570956/)
+- [BUILD 06 — تجميعة كاملة مع شاشة / 19,900 ليرة](https://www.facebook.com/Greenstore.tech/videos/1727067268421618/)
